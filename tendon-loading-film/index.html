@@ -1,0 +1,222 @@
+<title>Built to Be Loaded</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Barlow:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600;700&display=swap">
+<style>
+/* Layout: a dark screening-room stage up top, transport and chapters under it, then the scene's script as a two-column reading panel. */
+:root {
+  --bg: #f3f4f7; --surface: #ffffff; --fg: #141821; --muted: #5a6475; --line: #dde1e8;
+  --accent: #b9770e; --accent-soft: #fbefd9; --stage: #0a0d15;
+  --human: #12876c; --animal: #b5650a; --theory: #6a46c9;
+  --display: "Barlow Condensed", "Arial Narrow", sans-serif;
+  --body: "Barlow", system-ui, sans-serif;
+  --mono: "JetBrains Mono", ui-monospace, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #0c0f16; --surface: #141925; --fg: #e9edf3; --muted: #9aa5b8; --line: #252d3c;
+  --accent: #f2b84b; --accent-soft: #2a2213; --human: #3fd0b0; --animal: #f2a33b; --theory: #b08cff; color-scheme: dark } }
+:root[data-theme="dark"] {
+  --bg: #0c0f16; --surface: #141925; --fg: #e9edf3; --muted: #9aa5b8; --line: #252d3c;
+  --accent: #f2b84b; --accent-soft: #2a2213; --human: #3fd0b0; --animal: #f2a33b; --theory: #b08cff; color-scheme: dark }
+* { box-sizing: border-box }
+body { background: var(--bg); color: var(--fg); font: 400 16px/1.55 var(--body); }
+.wrap { max-width: 1240px; margin: 0 auto; padding-block: 28px 64px; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); display: grid; gap: 20px; }
+header { display: grid; gap: 4px }
+.eyebrow { font: 600 12px/1.2 var(--mono); letter-spacing: .12em; text-transform: uppercase; color: var(--accent) }
+h1 { font: 800 clamp(40px, 7vw, 68px)/0.95 var(--display); letter-spacing: .01em; margin: 0; text-transform: uppercase; text-wrap: balance }
+.lede { color: var(--muted); max-width: 70ch; margin: 4px 0 0 }
+.stage { position: relative; background: var(--stage); border-radius: 10px; overflow: hidden; aspect-ratio: 16 / 9; max-width: 100%; }
+.stage canvas { display: block; width: 100%; height: 100%; cursor: pointer }
+.bigplay { position: absolute; inset: 0; margin: auto; width: 84px; height: 84px; border-radius: 50%; border: 0; background: rgba(242,184,75,.95); color: #141821; display: grid; place-items: center; cursor: pointer; box-shadow: 0 6px 30px rgba(0,0,0,.45) }
+.bigplay svg { width: 34px; height: 34px; margin-left: 5px }
+.bar { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 14px }
+.btn { font: 600 14px var(--body); color: var(--fg); background: var(--surface); border: 1px solid var(--line); border-radius: 8px; padding: 8px 12px; cursor: pointer; display: inline-flex; align-items: center; gap: 6px }
+.btn:hover { border-color: var(--accent) }
+.btn:focus-visible, select:focus-visible, input:focus-visible, .chap:focus-visible, .tab:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px }
+.btn svg { width: 16px; height: 16px }
+.time { font: 500 13px var(--mono); color: var(--muted); font-variant-numeric: tabular-nums; min-width: 11ch }
+.scrub { position: relative; flex: 1 1 260px; min-width: 0; height: 28px; display: flex; align-items: center }
+.scrub input { width: 100%; accent-color: var(--accent); margin: 0; position: relative; z-index: 1; background: transparent }
+.ticks { position: absolute; inset: 0; pointer-events: none }
+.ticks i { position: absolute; top: 4px; bottom: 4px; width: 1px; background: var(--line) }
+label.sel { display: inline-flex; align-items: center; gap: 6px; font: 500 13px var(--body); color: var(--muted) }
+select { font: 600 14px var(--body); color: var(--fg); background: var(--surface); border: 1px solid var(--line); border-radius: 8px; padding: 7px 8px }
+.chapters { display: grid; grid-template-columns: repeat(auto-fill, minmax(178px, 1fr)); gap: 8px }
+.chap { text-align: left; background: var(--surface); border: 1px solid var(--line); border-radius: 8px; padding: 10px 12px; cursor: pointer; color: var(--fg); display: grid; gap: 2px; font: inherit }
+.chap .n { font: 600 11px var(--mono); color: var(--muted); letter-spacing: .06em; display: flex; justify-content: space-between }
+.chap .t { font: 700 17px/1.1 var(--display); text-transform: uppercase; letter-spacing: .02em }
+.chap .w { font: 500 13px var(--body); color: var(--accent) }
+.chap[aria-current="true"] { border-color: var(--accent); background: var(--accent-soft) }
+.panel { background: var(--surface); border: 1px solid var(--line); border-radius: 10px; padding: 22px clamp(16px, 3vw, 30px); display: grid; gap: 14px }
+.panel-head { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 10px; align-items: baseline }
+.panel h2 { font: 800 30px/1 var(--display); text-transform: uppercase; margin: 0; letter-spacing: .01em }
+.panel h2 small { font: 500 16px var(--body); color: var(--accent); text-transform: none; margin-left: 8px; letter-spacing: 0 }
+.tabs { display: flex; gap: 4px; flex-wrap: wrap; border-bottom: 1px solid var(--line) }
+.tab { font: 600 14px var(--body); background: none; border: 0; border-bottom: 2px solid transparent; padding: 8px 10px; color: var(--muted); cursor: pointer; margin-bottom: -1px }
+.tab[aria-selected="true"] { color: var(--fg); border-bottom-color: var(--accent) }
+.tab[disabled] { opacity: .4; cursor: default }
+.copy { max-width: 76ch; min-width: 0 }
+.copy p { margin: 0 0 12px }
+.copy ul { margin: 0 0 12px; padding-left: 20px }
+.copy li { margin: 0 0 6px }
+.copy li ul { margin-top: 6px }
+.copy strong { font-weight: 700 }
+.copy h3 { font: 700 15px var(--mono); letter-spacing: .06em; text-transform: uppercase; color: var(--muted); margin: 18px 0 8px }
+.tag { font: 700 11px var(--mono); letter-spacing: .04em; padding: 1px 7px; border-radius: 999px; border: 1px solid currentColor; white-space: nowrap; vertical-align: 1px }
+.tag.h { color: var(--human) } .tag.a { color: var(--animal) } .tag.t { color: var(--theory) }
+.legend { display: flex; flex-wrap: wrap; gap: 8px 18px; font-size: 14px; color: var(--muted) }
+.foot { font-size: 14px; color: var(--muted); max-width: 76ch }
+.table-wrap { overflow-x: auto }
+table { border-collapse: collapse; width: 100%; min-width: 620px; font-size: 15px }
+th, td { border: 1px solid var(--line); padding: 8px 10px; text-align: left; vertical-align: top }
+th { font: 600 12px var(--mono); letter-spacing: .06em; text-transform: uppercase; color: var(--muted) }
+@media (max-width: 560px) { .panel h2 small { display: block; margin: 6px 0 0 } }
+</style>
+
+<div class="wrap">
+  <header>
+    <div class="eyebrow">Peak Wellness Sports Chiropractic · Clinical education</div>
+    <h1>Built to Be Loaded</h1>
+    <p class="lede">What is happening inside a painful tendon, why loading is the first-line treatment, and why it works, with honest limits on what the research proves. Built for Peak Wellness staff.</p>
+  </header>
+
+  <div class="stage" id="stage">
+    <canvas id="film" width="1600" height="900" aria-label="Animated film about tendinopathy and loading"></canvas>
+    <button class="bigplay" id="bigplay" aria-label="Play film"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M6 4l15 8-15 8z"/></svg></button>
+  </div>
+
+  <div class="bar">
+    <button class="btn" id="play" aria-label="Play"><svg viewBox="0 0 24 24" fill="currentColor" id="playicon"><path d="M6 4l15 8-15 8z"/></svg><span id="playlabel">Play</span></button>
+    <span class="time" id="time">0:00 / 0:00</span>
+    <div class="scrub"><div class="ticks" id="ticks"></div><input type="range" id="scrub" min="0" max="1000" step="0.01" value="0" aria-label="Seek"></div>
+    <label class="sel" for="caps">Captions
+      <select id="caps"><option value="sci">On</option><option value="off">Off</option></select>
+    </label>
+    <label class="sel" for="speed">Speed
+      <select id="speed"><option value="0.5">0.5×</option><option value="0.75">0.75×</option><option value="1" selected>1×</option><option value="1.25">1.25×</option><option value="1.5">1.5×</option></select>
+    </label>
+    <button class="btn" id="fs" aria-label="Full screen"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg></button>
+  </div>
+
+  <nav class="chapters" id="chapters" aria-label="Scenes"></nav>
+
+  <section class="panel" aria-live="polite">
+    <div class="panel-head">
+      <h2 id="ptitle">Scene</h2>
+          </div>
+    <div class="tabs" role="tablist">
+      <button class="tab" role="tab" id="tab-n" aria-selected="true" data-k="n">Narration</button>
+      <button class="tab" role="tab" id="tab-p" aria-selected="false" data-k="p">On screen + notes</button>
+      <button class="tab" role="tab" id="tab-c" aria-selected="false" data-k="c">Sources</button>
+    </div>
+    <div class="copy" id="copy"></div>
+  </section>
+
+  <section class="panel"><h2>Key takeaways for staff</h2><div class="copy"><ul>
+<li>Tendon pain is usually a load versus capacity problem, not a tendon that is torn or fragile.</li>
+<li>The continuum model describes reactive, disrepair, and degenerative stages, but it is a useful map, not a perfect one, because imaging cannot always confirm the stage.</li>
+<li>Pain does not line up neatly with what the tendon looks like on imaging, because pain is an output of the nervous system.</li>
+<li>Structured, progressive loading is the cornerstone of rehab. No single loading style (isometric, eccentric, or heavy slow resistance) has been shown to be clearly superior.</li>
+<li>There are two clocks. The nervous system can reduce pain within minutes to hours. Tendon tissue takes weeks to months to adapt.</li>
+<li>Rest alone calms symptoms but does not rebuild capacity.</li>
+<li>Certainty of evidence is low to moderate, and metabolic health can affect how well a tendon responds.</li>
+<li>Avoid claims we cannot back up, like breaking up scar tissue.</li></ul></div></section>
+<p class="foot">Captions in the film show the narration. The isometric pain-relief finding (Scene 10) comes from a single study, and the imaging comparison (Scene 6) is illustrative.</p>
+</div>
+
+<script src="film-core.js"></script>
+<script src="tendon-engine.js"></script>
+<script src="tendon-scenes.js"></script>
+<script>
+const H_='',A_='',T_='';
+const SCRIPT = [
+{ n: `<p>Title card: Built to Be Loaded. Tendinopathy, loading, and why exercise works.</p>`, p: `<h3>On screen</h3><p>Built to Be Loaded</p><h3>Production note</h3><p>Audience: Peak Wellness staff, usable for athletes and parents with light edits. Color code: healthy collagen gold, disorganized collagen gray-brown, pain red, sensitized nerves orange, pain inhibition cool blue.</p>`, c: `<ul><li>Exercise Loading Strategies for Patellar Tendinopathy: systematic review and meta-analysis, 2026</li><li>Maetz et al., 2023. Orthopaedic Journal of Sports Medicine. Loading protocols for midportion Achilles tendinopathy</li><li>Comparative effectiveness of exercise for patellar tendinopathy: network meta-analysis. BMC Sports Sci Med Rehabil, 2026</li><li>Human tendon adaptation to mechanical loading: systematic review and meta-analysis. Sports Medicine Open</li><li>Cook & Purdam, 2009. British Journal of Sports Medicine. Is tendon pathology a continuum?</li><li>Cook, Rio, Purdam & Docking, 2016. British Journal of Sports Medicine. Revisiting the continuum model</li><li>Rio et al., 2015. British Journal of Sports Medicine. Isometric exercise induces analgesia in patellar tendinopathy</li><li>Beyond Mechanical Load: metabolic factors in sports tendinopathy. Journal of Clinical Medicine, 2025</li><li>The efficacy of eccentric exercise for Achilles tendinopathy: systematic review and meta-analysis, 2026</li></ul>` },
+{ n: `<p>Tendon pain is one of the most common overuse problems we see in athletes.</p><p>It shows up at the knee, the Achilles, the shoulder, the elbow.</p><p>It hurts when you load it, it gets better with rest, and then it comes right back.</p><p>So what is actually going on in there, and why does exercise fix it?</p>`, p: `<h3>On screen</h3><p>Tendon pain. Common. Frustrating. Misunderstood.</p><h3>Production note</h3><p>The red pulse on the patellar tendon syncs with the landing.</p>`, c: `<ul><li>Exercise Loading Strategies for Patellar Tendinopathy: systematic review and meta-analysis, 2026</li><li>Maetz et al., 2023. Orthopaedic Journal of Sports Medicine. Loading protocols for midportion Achilles tendinopathy</li><li>Comparative effectiveness of exercise for patellar tendinopathy: network meta-analysis. BMC Sports Sci Med Rehabil, 2026</li><li>Human tendon adaptation to mechanical loading: systematic review and meta-analysis. Sports Medicine Open</li><li>Cook & Purdam, 2009. British Journal of Sports Medicine. Is tendon pathology a continuum?</li><li>Cook, Rio, Purdam & Docking, 2016. British Journal of Sports Medicine. Revisiting the continuum model</li><li>Rio et al., 2015. British Journal of Sports Medicine. Isometric exercise induces analgesia in patellar tendinopathy</li><li>Beyond Mechanical Load: metabolic factors in sports tendinopathy. Journal of Clinical Medicine, 2025</li><li>The efficacy of eccentric exercise for Achilles tendinopathy: systematic review and meta-analysis, 2026</li></ul>` },
+{ n: `<p>A healthy tendon is like a thick, strong rope made of collagen fibers, all lined up in the same direction.</p><p>It connects muscle to bone, and its job is to store and release energy, like a spring.</p><p>Every time you jump, sprint, or cut, the tendon stretches and snaps back.</p><p>Between those fibers are tendon cells that constantly maintain and rebuild the tissue.</p>`, p: `<h3>On screen</h3><p>Labels: collagen fibers, tendon cells, muscle, bone.</p><h3>Production note</h3><p>Gentle stretch animation: the tendon lengthens and springs back.</p>`, c: `<ul><li>Exercise Loading Strategies for Patellar Tendinopathy: systematic review and meta-analysis, 2026</li><li>Maetz et al., 2023. Orthopaedic Journal of Sports Medicine. Loading protocols for midportion Achilles tendinopathy</li><li>Comparative effectiveness of exercise for patellar tendinopathy: network meta-analysis. BMC Sports Sci Med Rehabil, 2026</li><li>Human tendon adaptation to mechanical loading: systematic review and meta-analysis. Sports Medicine Open</li><li>Cook & Purdam, 2009. British Journal of Sports Medicine. Is tendon pathology a continuum?</li><li>Cook, Rio, Purdam & Docking, 2016. British Journal of Sports Medicine. Revisiting the continuum model</li><li>Rio et al., 2015. British Journal of Sports Medicine. Isometric exercise induces analgesia in patellar tendinopathy</li><li>Beyond Mechanical Load: metabolic factors in sports tendinopathy. Journal of Clinical Medicine, 2025</li><li>The efficacy of eccentric exercise for Achilles tendinopathy: systematic review and meta-analysis, 2026</li></ul>` },
+{ n: `<p>Here is the key idea. Tendon cells respond to mechanical load.</p><p>When you load a tendon in a progressive way, the cells sense the force and build more collagen, and over time the tendon gets stronger and stiffer.</p><p>Think of it as two numbers. How much load the tendon is asked to handle, and how much load it has the capacity to handle.</p><p>As long as capacity stays above load, the tendon is fine.</p>`, p: `<h3>On screen</h3><p>Capacity above load equals no problem.</p><h3>Production note</h3><p>The Capacity vs Load graphic is reused in later scenes.</p>`, c: `<ul><li>Exercise Loading Strategies for Patellar Tendinopathy: systematic review and meta-analysis, 2026</li><li>Maetz et al., 2023. Orthopaedic Journal of Sports Medicine. Loading protocols for midportion Achilles tendinopathy</li><li>Comparative effectiveness of exercise for patellar tendinopathy: network meta-analysis. BMC Sports Sci Med Rehabil, 2026</li><li>Human tendon adaptation to mechanical loading: systematic review and meta-analysis. Sports Medicine Open</li><li>Cook & Purdam, 2009. British Journal of Sports Medicine. Is tendon pathology a continuum?</li><li>Cook, Rio, Purdam & Docking, 2016. British Journal of Sports Medicine. Revisiting the continuum model</li><li>Rio et al., 2015. British Journal of Sports Medicine. Isometric exercise induces analgesia in patellar tendinopathy</li><li>Beyond Mechanical Load: metabolic factors in sports tendinopathy. Journal of Clinical Medicine, 2025</li><li>The efficacy of eccentric exercise for Achilles tendinopathy: systematic review and meta-analysis, 2026</li></ul>` },
+{ n: `<p>Now picture a sudden spike in load. A new season, more jumping, a tournament weekend.</p><p>Load jumps above capacity.</p><p>The tendon cells react by producing large molecules that pull in water, and the tendon thickens.</p><p>Notice what this is. The classic model describes this early stage as a non-inflammatory reaction to overload, not a classic infection-style inflammation.</p><p>The tendon is not broken. It is reacting.</p>`, p: `<h3>On screen</h3><p>Overload, not inflammation.</p><h3>Production note</h3><p>No tearing or rupture is shown. The early reactive stage is thickened and irritated, not torn.</p>`, c: `<ul><li>Exercise Loading Strategies for Patellar Tendinopathy: systematic review and meta-analysis, 2026</li><li>Maetz et al., 2023. Orthopaedic Journal of Sports Medicine. Loading protocols for midportion Achilles tendinopathy</li><li>Comparative effectiveness of exercise for patellar tendinopathy: network meta-analysis. BMC Sports Sci Med Rehabil, 2026</li><li>Human tendon adaptation to mechanical loading: systematic review and meta-analysis. Sports Medicine Open</li><li>Cook & Purdam, 2009. British Journal of Sports Medicine. Is tendon pathology a continuum?</li><li>Cook, Rio, Purdam & Docking, 2016. British Journal of Sports Medicine. Revisiting the continuum model</li><li>Rio et al., 2015. British Journal of Sports Medicine. Isometric exercise induces analgesia in patellar tendinopathy</li><li>Beyond Mechanical Load: metabolic factors in sports tendinopathy. Journal of Clinical Medicine, 2025</li><li>The efficacy of eccentric exercise for Achilles tendinopathy: systematic review and meta-analysis, 2026</li></ul>` },
+{ n: `<p>Researchers Cook and Purdam proposed a continuum model to explain the different stages of tendon pathology.</p><p>First, the reactive stage, where the tendon thickens in response to overload.</p><p>Second, a disrepair stage, where the structure becomes more disorganized and the body tries to remodel.</p><p>And third, a degenerative stage, where parts of the tendon have changed in a way that is much harder to reverse.</p><p>The early stages have a lot of capacity to recover.</p><p>And the model has been revisited and refined since, partly because our imaging is not good enough to perfectly test it in humans.</p><p>So treat it as a useful map, not a perfect one.</p>`, p: `<h3>On screen</h3><p>Reactive and disrepair can adapt. Degenerative has limited ability to reverse.</p><h3>Production note</h3><p>Caption near the timeline: A model, not a diagnosis. Imaging cannot always tell us which stage a tendon is in.</p>`, c: `<ul><li>Exercise Loading Strategies for Patellar Tendinopathy: systematic review and meta-analysis, 2026</li><li>Maetz et al., 2023. Orthopaedic Journal of Sports Medicine. Loading protocols for midportion Achilles tendinopathy</li><li>Comparative effectiveness of exercise for patellar tendinopathy: network meta-analysis. BMC Sports Sci Med Rehabil, 2026</li><li>Human tendon adaptation to mechanical loading: systematic review and meta-analysis. Sports Medicine Open</li><li>Cook & Purdam, 2009. British Journal of Sports Medicine. Is tendon pathology a continuum?</li><li>Cook, Rio, Purdam & Docking, 2016. British Journal of Sports Medicine. Revisiting the continuum model</li><li>Rio et al., 2015. British Journal of Sports Medicine. Isometric exercise induces analgesia in patellar tendinopathy</li><li>Beyond Mechanical Load: metabolic factors in sports tendinopathy. Journal of Clinical Medicine, 2025</li><li>The efficacy of eccentric exercise for Achilles tendinopathy: systematic review and meta-analysis, 2026</li></ul>` },
+{ n: `<p>Here is something that surprises a lot of people.</p><p>What a tendon looks like on imaging does not line up neatly with how much it hurts.</p><p>Plenty of people have messy-looking tendons with no pain, and some people have a painful tendon that looks fairly normal.</p><p>Pain is not a direct meter reading from the tissue. It is an output produced by the nervous system, and that system can be sensitized.</p><p>Nerves around the tendon become more reactive, and the spinal cord and brain can turn the volume up.</p><p>That is why we cannot just treat the picture. We have to treat the person.</p>`, p: `<h3>On screen</h3><p>Pain is an output of the nervous system, not a direct readout of tissue damage.</p><h3>Production note</h3><p>The ultrasound comparison is conceptual and labeled illustrative.</p>`, c: `<ul><li>Exercise Loading Strategies for Patellar Tendinopathy: systematic review and meta-analysis, 2026</li><li>Maetz et al., 2023. Orthopaedic Journal of Sports Medicine. Loading protocols for midportion Achilles tendinopathy</li><li>Comparative effectiveness of exercise for patellar tendinopathy: network meta-analysis. BMC Sports Sci Med Rehabil, 2026</li><li>Human tendon adaptation to mechanical loading: systematic review and meta-analysis. Sports Medicine Open</li><li>Cook & Purdam, 2009. British Journal of Sports Medicine. Is tendon pathology a continuum?</li><li>Cook, Rio, Purdam & Docking, 2016. British Journal of Sports Medicine. Revisiting the continuum model</li><li>Rio et al., 2015. British Journal of Sports Medicine. Isometric exercise induces analgesia in patellar tendinopathy</li><li>Beyond Mechanical Load: metabolic factors in sports tendinopathy. Journal of Clinical Medicine, 2025</li><li>The efficacy of eccentric exercise for Achilles tendinopathy: systematic review and meta-analysis, 2026</li></ul>` },
+{ n: `<p>This is why rest alone so often fails.</p><p>Rest calms the symptoms, because you stop poking the sensitive tendon.</p><p>But it does nothing to rebuild capacity, and it can actually let capacity slip.</p><p>So the athlete comes back, load goes right back above capacity, and the pain returns.</p><p>The tendon does not need to be protected forever. It needs to be loaded in a smart, progressive way.</p>`, p: `<h3>On screen</h3><p>Rest lowers the symptoms. It also lowers capacity.</p><h3>Production note</h3><p>Reuses the Capacity vs Load graphic.</p>`, c: `<ul><li>Exercise Loading Strategies for Patellar Tendinopathy: systematic review and meta-analysis, 2026</li><li>Maetz et al., 2023. Orthopaedic Journal of Sports Medicine. Loading protocols for midportion Achilles tendinopathy</li><li>Comparative effectiveness of exercise for patellar tendinopathy: network meta-analysis. BMC Sports Sci Med Rehabil, 2026</li><li>Human tendon adaptation to mechanical loading: systematic review and meta-analysis. Sports Medicine Open</li><li>Cook & Purdam, 2009. British Journal of Sports Medicine. Is tendon pathology a continuum?</li><li>Cook, Rio, Purdam & Docking, 2016. British Journal of Sports Medicine. Revisiting the continuum model</li><li>Rio et al., 2015. British Journal of Sports Medicine. Isometric exercise induces analgesia in patellar tendinopathy</li><li>Beyond Mechanical Load: metabolic factors in sports tendinopathy. Journal of Clinical Medicine, 2025</li><li>The efficacy of eccentric exercise for Achilles tendinopathy: systematic review and meta-analysis, 2026</li></ul>` },
+{ n: `<p>So what does the evidence say?</p><p>Across systematic reviews and meta-analyses, structured tendon loading exercise remains central to rehabilitation.</p><p>But here is the part that surprises people. When researchers compare isometrics, eccentrics, heavy slow resistance, and other loading styles head to head, no single one comes out clearly on top.</p><p>A 2023 meta-analysis of Achilles tendinopathy concluded that regardless of the protocol, heavy slow resistance, eccentric, concentric, or isometric, tendon loading remains an effective and recommended intervention.</p><p>They all follow a similar pattern, which is to gradually increase the load to improve load tolerance.</p><p>A recent patellar tendon network meta-analysis found that no intervention demonstrated statistical superiority over heavy slow resistance training.</p><p>And the certainty of the evidence is still low to moderate, so we should be humble about the details.</p>`, p: `<h3>On screen</h3><p>Structured tendon loading is the cornerstone of rehab. No single loading type has been shown to be clearly superior.</p><h3>Production note</h3><p>Neutral tone. No winner shown.</p>`, c: `<ul><li>Exercise Loading Strategies for Patellar Tendinopathy: systematic review and meta-analysis, 2026</li><li>Maetz et al., 2023. Orthopaedic Journal of Sports Medicine. Loading protocols for midportion Achilles tendinopathy</li><li>Comparative effectiveness of exercise for patellar tendinopathy: network meta-analysis. BMC Sports Sci Med Rehabil, 2026</li><li>Human tendon adaptation to mechanical loading: systematic review and meta-analysis. Sports Medicine Open</li><li>Cook & Purdam, 2009. British Journal of Sports Medicine. Is tendon pathology a continuum?</li><li>Cook, Rio, Purdam & Docking, 2016. British Journal of Sports Medicine. Revisiting the continuum model</li><li>Rio et al., 2015. British Journal of Sports Medicine. Isometric exercise induces analgesia in patellar tendinopathy</li><li>Beyond Mechanical Load: metabolic factors in sports tendinopathy. Journal of Clinical Medicine, 2025</li><li>The efficacy of eccentric exercise for Achilles tendinopathy: systematic review and meta-analysis, 2026</li></ul>` },
+{ n: `<p>Inside the tendon, controlled mechanical tension is the signal that tells tendon cells to build.</p><p>Studies of tendon adaptation to loading show that increased chronic loading leads to structural and mechanical changes, such as a stiffer and thicker tendon.</p><p>Heavy slow resistance work, for example, is thought to increase tendon stiffness and cross-sectional area by applying controlled mechanical tension.</p><p>But this is slow. Tendons adapt over weeks and months, not days.</p><p>That is why we keep telling athletes to stay patient and consistent.</p>`, p: `<h3>On screen</h3><p>Tendon adaptation is slow. Weeks to months.</p><h3>Production note</h3><p>A week counter shows time passing.</p>`, c: `<ul><li>Exercise Loading Strategies for Patellar Tendinopathy: systematic review and meta-analysis, 2026</li><li>Maetz et al., 2023. Orthopaedic Journal of Sports Medicine. Loading protocols for midportion Achilles tendinopathy</li><li>Comparative effectiveness of exercise for patellar tendinopathy: network meta-analysis. BMC Sports Sci Med Rehabil, 2026</li><li>Human tendon adaptation to mechanical loading: systematic review and meta-analysis. Sports Medicine Open</li><li>Cook & Purdam, 2009. British Journal of Sports Medicine. Is tendon pathology a continuum?</li><li>Cook, Rio, Purdam & Docking, 2016. British Journal of Sports Medicine. Revisiting the continuum model</li><li>Rio et al., 2015. British Journal of Sports Medicine. Isometric exercise induces analgesia in patellar tendinopathy</li><li>Beyond Mechanical Load: metabolic factors in sports tendinopathy. Journal of Clinical Medicine, 2025</li><li>The efficacy of eccentric exercise for Achilles tendinopathy: systematic review and meta-analysis, 2026</li></ul>` },
+{ n: `<p>But if tendon rebuilding takes weeks, why do some athletes feel better right after a session?</p><p>Because there is a second, much faster mechanism, and it is in the nervous system.</p><p>One study of patellar tendinopathy found that a single bout of isometric contractions reduced tendon pain immediately, for at least 45 minutes afterward, and increased strength.</p><p>Importantly, the drop in pain was paralleled by a reduction in cortical inhibition, which tells us the brain's motor control and pain systems were responding, not just the tendon.</p><p>That fits the broader picture that exercise engages the body's own pain inhibition system, including endogenous opioids and serotonin.</p>`, p: `<h3>On screen</h3><p>Pain relief within minutes. One study, not a guarantee.</p><h3>Production note</h3><p>Single isometric session reduced tendon pain for at least 45 minutes (Rio et al., 2015).</p>`, c: `<ul><li>Exercise Loading Strategies for Patellar Tendinopathy: systematic review and meta-analysis, 2026</li><li>Maetz et al., 2023. Orthopaedic Journal of Sports Medicine. Loading protocols for midportion Achilles tendinopathy</li><li>Comparative effectiveness of exercise for patellar tendinopathy: network meta-analysis. BMC Sports Sci Med Rehabil, 2026</li><li>Human tendon adaptation to mechanical loading: systematic review and meta-analysis. Sports Medicine Open</li><li>Cook & Purdam, 2009. British Journal of Sports Medicine. Is tendon pathology a continuum?</li><li>Cook, Rio, Purdam & Docking, 2016. British Journal of Sports Medicine. Revisiting the continuum model</li><li>Rio et al., 2015. British Journal of Sports Medicine. Isometric exercise induces analgesia in patellar tendinopathy</li><li>Beyond Mechanical Load: metabolic factors in sports tendinopathy. Journal of Clinical Medicine, 2025</li><li>The efficacy of eccentric exercise for Achilles tendinopathy: systematic review and meta-analysis, 2026</li></ul>` },
+{ n: `<p>So there are two clocks running at the same time.</p><p>A fast clock in the nervous system that can turn pain down within minutes or hours, and a slow clock in the tendon tissue that rebuilds capacity over weeks and months.</p><p>The fast clock is what makes loading tolerable and keeps the athlete training.</p><p>The slow clock is what actually makes the tendon more resilient.</p><p>Good rehab uses both.</p>`, p: `<h3>On screen</h3><p>Fast relief. Slow rebuild. Both matter.</p><h3>Production note</h3><p>The central takeaway scene, held a beat longer.</p>`, c: `<ul><li>Exercise Loading Strategies for Patellar Tendinopathy: systematic review and meta-analysis, 2026</li><li>Maetz et al., 2023. Orthopaedic Journal of Sports Medicine. Loading protocols for midportion Achilles tendinopathy</li><li>Comparative effectiveness of exercise for patellar tendinopathy: network meta-analysis. BMC Sports Sci Med Rehabil, 2026</li><li>Human tendon adaptation to mechanical loading: systematic review and meta-analysis. Sports Medicine Open</li><li>Cook & Purdam, 2009. British Journal of Sports Medicine. Is tendon pathology a continuum?</li><li>Cook, Rio, Purdam & Docking, 2016. British Journal of Sports Medicine. Revisiting the continuum model</li><li>Rio et al., 2015. British Journal of Sports Medicine. Isometric exercise induces analgesia in patellar tendinopathy</li><li>Beyond Mechanical Load: metabolic factors in sports tendinopathy. Journal of Clinical Medicine, 2025</li><li>The efficacy of eccentric exercise for Achilles tendinopathy: systematic review and meta-analysis, 2026</li></ul>` },
+{ n: `<p>Let us be honest about what we do not know.</p><p>The certainty of the evidence is generally low to moderate, so we should not pretend there is one perfect protocol.</p><p>Metabolic health appears to matter too. A recent systematic review found that conditions like metabolic syndrome significantly impair outcomes from standard rehab protocols, and some of the proposed reasons involve changes to collagen quality in the tendon.</p><p>And the continuum model suggests that an irritable, early reactive tendon may need a different dose than a long-standing degenerative one.</p><p>So the plan has to fit the athlete and the stage of the tendon.</p>`, p: `<h3>On screen</h3><p>Four caveats: evidence certainty, loading type, metabolic health, stage of the tendon.</p><h3>Production note</h3><p>Framed as confidence plus honesty, not negativity.</p>`, c: `<ul><li>Exercise Loading Strategies for Patellar Tendinopathy: systematic review and meta-analysis, 2026</li><li>Maetz et al., 2023. Orthopaedic Journal of Sports Medicine. Loading protocols for midportion Achilles tendinopathy</li><li>Comparative effectiveness of exercise for patellar tendinopathy: network meta-analysis. BMC Sports Sci Med Rehabil, 2026</li><li>Human tendon adaptation to mechanical loading: systematic review and meta-analysis. Sports Medicine Open</li><li>Cook & Purdam, 2009. British Journal of Sports Medicine. Is tendon pathology a continuum?</li><li>Cook, Rio, Purdam & Docking, 2016. British Journal of Sports Medicine. Revisiting the continuum model</li><li>Rio et al., 2015. British Journal of Sports Medicine. Isometric exercise induces analgesia in patellar tendinopathy</li><li>Beyond Mechanical Load: metabolic factors in sports tendinopathy. Journal of Clinical Medicine, 2025</li><li>The efficacy of eccentric exercise for Achilles tendinopathy: systematic review and meta-analysis, 2026</li></ul>` },
+{ n: `<p>So here is how we use this.</p><p>We load the tendon instead of just resting it.</p><p>We progress gradually as capacity improves.</p><p>We use symptoms as feedback, not as an automatic stop sign.</p><p>We set the expectation that tissue change takes weeks to months, even if the nervous system gives us quicker relief along the way.</p><p>We look at the whole athlete, not just the tendon.</p><p>And we match the dose to how irritable the tendon is.</p><p>We do not claim we are breaking up scar tissue or releasing something.</p><p>We are building capacity, and we are calming the system that is amplifying the pain.</p>`, p: `<h3>On screen</h3><p>Checklist: load it, progress it, use pain as a guide, be patient, treat the whole athlete, match the dose.</p><h3>Production note</h3><p>Ends on: We are building capacity, and calming the system that is amplifying the pain.</p>`, c: `<ul><li>Exercise Loading Strategies for Patellar Tendinopathy: systematic review and meta-analysis, 2026</li><li>Maetz et al., 2023. Orthopaedic Journal of Sports Medicine. Loading protocols for midportion Achilles tendinopathy</li><li>Comparative effectiveness of exercise for patellar tendinopathy: network meta-analysis. BMC Sports Sci Med Rehabil, 2026</li><li>Human tendon adaptation to mechanical loading: systematic review and meta-analysis. Sports Medicine Open</li><li>Cook & Purdam, 2009. British Journal of Sports Medicine. Is tendon pathology a continuum?</li><li>Cook, Rio, Purdam & Docking, 2016. British Journal of Sports Medicine. Revisiting the continuum model</li><li>Rio et al., 2015. British Journal of Sports Medicine. Isometric exercise induces analgesia in patellar tendinopathy</li><li>Beyond Mechanical Load: metabolic factors in sports tendinopathy. Journal of Clinical Medicine, 2025</li><li>The efficacy of eccentric exercise for Achilles tendinopathy: systematic review and meta-analysis, 2026</li></ul>` },
+{ n: `<p>Tendons are not fragile, and they are not broken.</p><p>They are adaptive tissue that needs the right load, at the right dose, over enough time.</p><p>Load it, build it, and trust it.</p>`, p: `<h3>On screen</h3><p>Load it. Build it. Trust it.</p><h3>Production note</h3><p>Clean, confident ending.</p>`, c: `<ul><li>Exercise Loading Strategies for Patellar Tendinopathy: systematic review and meta-analysis, 2026</li><li>Maetz et al., 2023. Orthopaedic Journal of Sports Medicine. Loading protocols for midportion Achilles tendinopathy</li><li>Comparative effectiveness of exercise for patellar tendinopathy: network meta-analysis. BMC Sports Sci Med Rehabil, 2026</li><li>Human tendon adaptation to mechanical loading: systematic review and meta-analysis. Sports Medicine Open</li><li>Cook & Purdam, 2009. British Journal of Sports Medicine. Is tendon pathology a continuum?</li><li>Cook, Rio, Purdam & Docking, 2016. British Journal of Sports Medicine. Revisiting the continuum model</li><li>Rio et al., 2015. British Journal of Sports Medicine. Isometric exercise induces analgesia in patellar tendinopathy</li><li>Beyond Mechanical Load: metabolic factors in sports tendinopathy. Journal of Clinical Medicine, 2025</li><li>The efficacy of eccentric exercise for Achilles tendinopathy: systematic review and meta-analysis, 2026</li></ul>` }
+];
+
+const cv = document.getElementById('film'), ctx = cv.getContext('2d');
+let T = 0, playing = false, speed = 1, capMode = 'sci', dirty = true, last = 0, curScene = -1, tab = 'n';
+const fmt = s => { s = Math.max(0, Math.floor(s)); return Math.floor(s / 60) + ':' + String(s % 60).padStart(2, '0'); };
+function sizeCanvas() {
+  const r = cv.getBoundingClientRect(); const dpr = Math.min(2, window.devicePixelRatio || 1);
+  const w = Math.max(320, Math.round(r.width * dpr)), h = Math.round(w * 9 / 16);
+  if (cv.width !== w) { cv.width = w; cv.height = h; dirty = true; }
+}
+function draw() {
+  ctx.setTransform(cv.width / W, 0, 0, cv.height / H, 0, 0);
+  ctx.clearRect(0, 0, W, H);
+  const L = renderFilm(ctx, T, capMode);
+  const si = SCENES.indexOf(L.sc); if (si !== curScene) { curScene = si; showScene(si); }
+  scrub.value = (T / TOTAL * 1000).toFixed(2); timeEl.textContent = fmt(T) + ' / ' + fmt(TOTAL);
+}
+function loop(ts) {
+  const dt = last ? Math.min(.1, (ts - last) / 1000) : 0; last = ts;
+  if (playing) { T += dt * speed; if (T >= TOTAL) { T = TOTAL - .001; setPlaying(false); } dirty = true; }
+  if (dirty) { draw(); dirty = false; }
+  requestAnimationFrame(loop);
+}
+const playBtn = document.getElementById('play'), big = document.getElementById('bigplay'), scrub = document.getElementById('scrub'), timeEl = document.getElementById('time');
+function setPlaying(p) {
+  playing = p; big.hidden = p;
+  document.getElementById('playlabel').textContent = p ? 'Pause' : 'Play';
+  playBtn.setAttribute('aria-label', p ? 'Pause' : 'Play');
+  document.getElementById('playicon').innerHTML = p ? '<path d="M6 4h4v16H6zM14 4h4v16h-4z"/>' : '<path d="M6 4l15 8-15 8z"/>';
+  if (p && T >= TOTAL - .01) T = 0;
+}
+playBtn.onclick = () => setPlaying(!playing); big.onclick = () => setPlaying(true); cv.onclick = () => setPlaying(!playing);
+scrub.oninput = () => { T = scrub.value / 1000 * TOTAL; dirty = true; };
+document.getElementById('caps').onchange = e => { capMode = e.target.value; dirty = true; };
+document.getElementById('speed').onchange = e => { speed = +e.target.value; };
+document.getElementById('fs').onclick = () => { const st = document.getElementById('stage'); try { const p = document.fullscreenElement ? document.exitFullscreen() : st.requestFullscreen(); if (p && p.catch) p.catch(() => {}); } catch (e) {} };
+document.addEventListener('keydown', e => {
+  if (e.target.closest('select,input,button')) { if (e.key !== ' ' || e.target.tagName !== 'BUTTON') return; }
+  if (e.key === ' ') { e.preventDefault(); setPlaying(!playing); }
+  if (e.key === 'ArrowRight') { T = Math.min(TOTAL - .01, T + 5); dirty = true; }
+  if (e.key === 'ArrowLeft') { T = Math.max(0, T - 5); dirty = true; }
+});
+const ticks = document.getElementById('ticks'), chaps = document.getElementById('chapters');
+SCENES.forEach((sc, i) => {
+  if (i) { const t = document.createElement('i'); t.style.left = (sc.start / TOTAL * 100) + '%'; ticks.appendChild(t); }
+  const b = document.createElement('button'); b.className = 'chap'; b.type = 'button';
+  b.innerHTML = `<span class="n"><span>${sc.num.replace('SCENE ', 'SCENE ')}</span><span>${fmt(sc.dur)}</span></span><span class="t">${sc.title}</span><span class="w">${sc.when}</span>`;
+  b.onclick = () => { T = sc.start + (i === 0 ? 0 : .01); dirty = true; setPlaying(true); };
+  chaps.appendChild(b);
+});
+function showScene(i) {
+  const sc = SCENES[i], s = SCRIPT[i];
+  document.getElementById('ptitle').innerHTML = `${sc.title}<small>${sc.when}</small>`;
+  [...chaps.children].forEach((c, k) => c.setAttribute('aria-current', k === i ? 'true' : 'false'));
+  const tc = document.getElementById('tab-c'); tc.disabled = !s.c;
+  if (tab === 'c' && !s.c) tab = 'n';
+  renderTab();
+}
+function renderTab() {
+  const s = SCRIPT[curScene];
+  document.querySelectorAll('.tab').forEach(b => b.setAttribute('aria-selected', b.dataset.k === tab ? 'true' : 'false'));
+  document.getElementById('copy').innerHTML = s[tab] || '';
+}
+document.querySelectorAll('.tab').forEach(b => b.onclick = () => { if (b.disabled) return; tab = b.dataset.k; renderTab(); });
+new ResizeObserver(sizeCanvas).observe(cv);
+sizeCanvas();
+T = 4.2; // poster frame: the title card
+requestAnimationFrame(loop);
+if (document.fonts && document.fonts.load) {
+  Promise.all(['700 40px "Barlow Condensed"', '800 40px "Barlow Condensed"', '500 20px "Barlow"', '600 20px "Barlow"', '600 16px "JetBrains Mono"', '700 16px "JetBrains Mono"'].map(f => document.fonts.load(f)))
+    .then(() => { dirty = true; }).catch(() => {});
+}
+window.FILM = { TOTAL, render: (c, t, mode) => { c.setTransform(c.canvas.width / W, 0, 0, c.canvas.height / H, 0, 0); renderFilm(c, t, mode); }, setT: t => { T = t; dirty = true; } };
+</script>

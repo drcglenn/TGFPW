@@ -1,0 +1,450 @@
+{
+ "shots": [
+  {
+   "d": 8,
+   "scene": "INTRO"
+  },
+  {
+   "d": 26.720000000000002,
+   "scene": "SCENE 01"
+  },
+  {
+   "d": 26.88,
+   "scene": "SCENE 02"
+  },
+  {
+   "d": 30.839999999999996,
+   "scene": "SCENE 03"
+  },
+  {
+   "d": 28.15,
+   "scene": "SCENE 04"
+  },
+  {
+   "d": 45.089999999999996,
+   "scene": "SCENE 05"
+  },
+  {
+   "d": 42.739999999999995,
+   "scene": "SCENE 06"
+  },
+  {
+   "d": 28.869999999999997,
+   "scene": "SCENE 07"
+  },
+  {
+   "d": 53.01,
+   "scene": "SCENE 08"
+  },
+  {
+   "d": 35.13,
+   "scene": "SCENE 09"
+  },
+  {
+   "d": 42.55,
+   "scene": "SCENE 10"
+  },
+  {
+   "d": 31.59,
+   "scene": "SCENE 11"
+  },
+  {
+   "d": 41.47,
+   "scene": "SCENE 12"
+  },
+  {
+   "d": 46.75,
+   "scene": "SCENE 13"
+  },
+  {
+   "d": 18.17,
+   "scene": "SCENE 14"
+  },
+  {
+   "d": 9,
+   "scene": "SCENE 14"
+  }
+ ],
+ "segs": [
+  {
+   "shot": 0,
+   "t": 0,
+   "text": "Built to be loaded. What is happening inside a painful tendon, and why loading works."
+  },
+  {
+   "shot": 1,
+   "t": 1.5,
+   "text": "Tendon pain is one of the most common overuse problems we see in athletes."
+  },
+  {
+   "shot": 1,
+   "t": 7.09,
+   "text": "It shows up at the knee, the Achilles, the shoulder, the elbow."
+  },
+  {
+   "shot": 1,
+   "t": 11.96,
+   "text": "It hurts when you load it, it gets better with rest, and then it comes right back."
+  },
+  {
+   "shot": 1,
+   "t": 18.630000000000003,
+   "text": "So what is actually going on in there, and why does exercise fix it?"
+  },
+  {
+   "shot": 2,
+   "t": 0,
+   "text": "A healthy tendon is like a thick, strong rope made of collagen fibers, all lined up in the same direction."
+  },
+  {
+   "shot": 2,
+   "t": 7.749999999999999,
+   "text": "It connects muscle to bone, and its job is to store and release energy, like a spring."
+  },
+  {
+   "shot": 2,
+   "t": 14.419999999999998,
+   "text": "Every time you jump, sprint, or cut, the tendon stretches and snaps back."
+  },
+  {
+   "shot": 2,
+   "t": 19.65,
+   "text": "Between those fibers are tendon cells that constantly maintain and rebuild the tissue."
+  },
+  {
+   "shot": 3,
+   "t": 0,
+   "text": "Here is the key idea. Tendon cells respond to mechanical load."
+  },
+  {
+   "shot": 3,
+   "t": 4.51,
+   "text": "When you load a tendon in a progressive way, the cells sense the force and build more collagen, and over time the tendon gets stronger and stiffer."
+  },
+  {
+   "shot": 3,
+   "t": 14.78,
+   "text": "Think of it as two numbers. How much load the tendon is asked to handle, and how much load it has the capacity to handle."
+  },
+  {
+   "shot": 3,
+   "t": 24.33,
+   "text": "As long as capacity stays above load, the tendon is fine."
+  },
+  {
+   "shot": 4,
+   "t": 0,
+   "text": "Now picture a sudden spike in load. A new season, more jumping, a tournament weekend."
+  },
+  {
+   "shot": 4,
+   "t": 5.949999999999999,
+   "text": "Load jumps above capacity."
+  },
+  {
+   "shot": 4,
+   "t": 7.9399999999999995,
+   "text": "The tendon cells react by producing large molecules that pull in water, and the tendon thickens."
+  },
+  {
+   "shot": 4,
+   "t": 14.25,
+   "text": "Notice what this is. The classic model describes this early stage as a non-inflammatory reaction to overload, not a classic infection-style inflammation."
+  },
+  {
+   "shot": 4,
+   "t": 22.72,
+   "text": "The tendon is not broken. It is reacting."
+  },
+  {
+   "shot": 5,
+   "t": 0,
+   "text": "Researchers Cook and Purdam proposed a continuum model to explain the different stages of tendon pathology."
+  },
+  {
+   "shot": 5,
+   "t": 6.31,
+   "text": "First, the reactive stage, where the tendon thickens in response to overload."
+  },
+  {
+   "shot": 5,
+   "t": 11.18,
+   "text": "Second, a disrepair stage, where the structure becomes more disorganized and the body tries to remodel."
+  },
+  {
+   "shot": 5,
+   "t": 17.49,
+   "text": "And third, a degenerative stage, where parts of the tendon have changed in a way that is much harder to reverse."
+  },
+  {
+   "shot": 5,
+   "t": 25.599999999999998,
+   "text": "The early stages have a lot of capacity to recover."
+  },
+  {
+   "shot": 5,
+   "t": 29.749999999999996,
+   "text": "And the model has been revisited and refined since, partly because our imaging is not good enough to perfectly test it in humans."
+  },
+  {
+   "shot": 5,
+   "t": 38.58,
+   "text": "So treat it as a useful map, not a perfect one."
+  },
+  {
+   "shot": 6,
+   "t": 0,
+   "text": "Here is something that surprises a lot of people."
+  },
+  {
+   "shot": 6,
+   "t": 3.79,
+   "text": "What a tendon looks like on imaging does not line up neatly with how much it hurts."
+  },
+  {
+   "shot": 6,
+   "t": 10.46,
+   "text": "Plenty of people have messy-looking tendons with no pain, and some people have a painful tendon that looks fairly normal."
+  },
+  {
+   "shot": 6,
+   "t": 18.21,
+   "text": "Pain is not a direct meter reading from the tissue. It is an output produced by the nervous system, and that system can be sensitized."
+  },
+  {
+   "shot": 6,
+   "t": 27.76,
+   "text": "Nerves around the tendon become more reactive, and the spinal cord and brain can turn the volume up."
+  },
+  {
+   "shot": 6,
+   "t": 34.79,
+   "text": "That is why we cannot just treat the picture. We have to treat the person."
+  },
+  {
+   "shot": 7,
+   "t": 0,
+   "text": "This is why rest alone so often fails."
+  },
+  {
+   "shot": 7,
+   "t": 3.4299999999999997,
+   "text": "Rest calms the symptoms, because you stop poking the sensitive tendon."
+  },
+  {
+   "shot": 7,
+   "t": 7.9399999999999995,
+   "text": "But it does nothing to rebuild capacity, and it can actually let capacity slip."
+  },
+  {
+   "shot": 7,
+   "t": 13.53,
+   "text": "So the athlete comes back, load goes right back above capacity, and the pain returns."
+  },
+  {
+   "shot": 7,
+   "t": 19.479999999999997,
+   "text": "The tendon does not need to be protected forever. It needs to be loaded in a smart, progressive way."
+  },
+  {
+   "shot": 8,
+   "t": 0,
+   "text": "So what does the evidence say?"
+  },
+  {
+   "shot": 8,
+   "t": 2.71,
+   "text": "Across systematic reviews and meta-analyses, structured tendon loading exercise remains central to rehabilitation."
+  },
+  {
+   "shot": 8,
+   "t": 7.9399999999999995,
+   "text": "But here is the part that surprises people. When researchers compare isometrics, eccentrics, heavy slow resistance, and other loading styles head to head, no single one comes out clearly on top."
+  },
+  {
+   "shot": 8,
+   "t": 19.65,
+   "text": "A 2023 meta-analysis of Achilles tendinopathy concluded that regardless of the protocol, heavy slow resistance, eccentric, concentric, or isometric, tendon loading remains an effective and recommended intervention."
+  },
+  {
+   "shot": 8,
+   "t": 29.919999999999998,
+   "text": "They all follow a similar pattern, which is to gradually increase the load to improve load tolerance."
+  },
+  {
+   "shot": 8,
+   "t": 36.589999999999996,
+   "text": "A recent patellar tendon network meta-analysis found that no intervention demonstrated statistical superiority over heavy slow resistance training."
+  },
+  {
+   "shot": 8,
+   "t": 43.62,
+   "text": "And the certainty of the evidence is still low to moderate, so we should be humble about the details."
+  },
+  {
+   "shot": 9,
+   "t": 0,
+   "text": "Inside the tendon, controlled mechanical tension is the signal that tells tendon cells to build."
+  },
+  {
+   "shot": 9,
+   "t": 5.949999999999999,
+   "text": "Studies of tendon adaptation to loading show that increased chronic loading leads to structural and mechanical changes, such as a stiffer and thicker tendon."
+  },
+  {
+   "shot": 9,
+   "t": 15.14,
+   "text": "Heavy slow resistance work, for example, is thought to increase tendon stiffness and cross-sectional area by applying controlled mechanical tension."
+  },
+  {
+   "shot": 9,
+   "t": 22.89,
+   "text": "But this is slow. Tendons adapt over weeks and months, not days."
+  },
+  {
+   "shot": 9,
+   "t": 27.76,
+   "text": "That is why we keep telling athletes to stay patient and consistent."
+  },
+  {
+   "shot": 10,
+   "t": 0,
+   "text": "But if tendon rebuilding takes weeks, why do some athletes feel better right after a session?"
+  },
+  {
+   "shot": 10,
+   "t": 6.31,
+   "text": "Because there is a second, much faster mechanism, and it is in the nervous system."
+  },
+  {
+   "shot": 10,
+   "t": 12.259999999999998,
+   "text": "One study of patellar tendinopathy found that a single bout of isometric contractions reduced tendon pain immediately, for at least 45 minutes afterward, and increased strength."
+  },
+  {
+   "shot": 10,
+   "t": 22.169999999999998,
+   "text": "Importantly, the drop in pain was paralleled by a reduction in cortical inhibition, which tells us the brain's motor control and pain systems were responding, not just the tendon."
+  },
+  {
+   "shot": 10,
+   "t": 33.16,
+   "text": "That fits the broader picture that exercise engages the body's own pain inhibition system, including endogenous opioids and serotonin."
+  },
+  {
+   "shot": 11,
+   "t": 0,
+   "text": "So there are two clocks running at the same time."
+  },
+  {
+   "shot": 11,
+   "t": 4.1499999999999995,
+   "text": "A fast clock in the nervous system that can turn pain down within minutes or hours, and a slow clock in the tendon tissue that rebuilds capacity over weeks and months."
+  },
+  {
+   "shot": 11,
+   "t": 15.86,
+   "text": "The fast clock is what makes loading tolerable and keeps the athlete training."
+  },
+  {
+   "shot": 11,
+   "t": 21.09,
+   "text": "The slow clock is what actually makes the tendon more resilient."
+  },
+  {
+   "shot": 11,
+   "t": 25.6,
+   "text": "Good rehab uses both."
+  },
+  {
+   "shot": 12,
+   "t": 0,
+   "text": "Let us be honest about what we do not know."
+  },
+  {
+   "shot": 12,
+   "t": 4.1499999999999995,
+   "text": "The certainty of the evidence is generally low to moderate, so we should not pretend there is one perfect protocol."
+  },
+  {
+   "shot": 12,
+   "t": 11.899999999999999,
+   "text": "Metabolic health appears to matter too. A recent systematic review found that conditions like metabolic syndrome significantly impair outcomes from standard rehab protocols, and some of the proposed reasons involve changes to collagen quality in the tendon."
+  },
+  {
+   "shot": 12,
+   "t": 25.77,
+   "text": "And the continuum model suggests that an irritable, early reactive tendon may need a different dose than a long-standing degenerative one."
+  },
+  {
+   "shot": 12,
+   "t": 33.879999999999995,
+   "text": "So the plan has to fit the athlete and the stage of the tendon."
+  },
+  {
+   "shot": 13,
+   "t": 0,
+   "text": "So here is how we use this."
+  },
+  {
+   "shot": 13,
+   "t": 3.0700000000000003,
+   "text": "We load the tendon instead of just resting it."
+  },
+  {
+   "shot": 13,
+   "t": 6.86,
+   "text": "We progress gradually as capacity improves."
+  },
+  {
+   "shot": 13,
+   "t": 9.57,
+   "text": "We use symptoms as feedback, not as an automatic stop sign."
+  },
+  {
+   "shot": 13,
+   "t": 14.08,
+   "text": "We set the expectation that tissue change takes weeks to months, even if the nervous system gives us quicker relief along the way."
+  },
+  {
+   "shot": 13,
+   "t": 22.91,
+   "text": "We look at the whole athlete, not just the tendon."
+  },
+  {
+   "shot": 13,
+   "t": 27.06,
+   "text": "And we match the dose to how irritable the tendon is."
+  },
+  {
+   "shot": 13,
+   "t": 31.57,
+   "text": "We do not claim we are breaking up scar tissue or releasing something."
+  },
+  {
+   "shot": 13,
+   "t": 36.8,
+   "text": "We are building capacity, and we are calming the system that is amplifying the pain."
+  },
+  {
+   "shot": 14,
+   "t": 0,
+   "text": "Tendons are not fragile, and they are not broken."
+  },
+  {
+   "shot": 14,
+   "t": 3.79,
+   "text": "They are adaptive tissue that needs the right load, at the right dose, over enough time."
+  },
+  {
+   "shot": 14,
+   "t": 10.1,
+   "text": "Load it, build it, and trust it."
+  },
+  {
+   "shot": 15,
+   "t": 0.5,
+   "text": "The sources behind this script are listed on screen."
+  }
+ ]
+}

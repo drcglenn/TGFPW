@@ -1,0 +1,610 @@
+[
+ {
+  "shot": 0,
+  "t": 0,
+  "text": "Built to be loaded. What is happening inside a painful tendon, and why loading works.",
+  "spoken": "Built to be loaded. What is happening inside a painful tendon, and why loading works.",
+  "dur": 5.1626666666666665,
+  "sr": 24000
+ },
+ {
+  "shot": 1,
+  "t": 1.5,
+  "text": "Tendon pain is one of the most common overuse problems we see in athletes.",
+  "spoken": "Tendon pain is one of the most common overuse problems we see in athletes.",
+  "dur": 4.736,
+  "sr": 24000
+ },
+ {
+  "shot": 1,
+  "t": 7.09,
+  "text": "It shows up at the knee, the Achilles, the shoulder, the elbow.",
+  "spoken": "It shows up at the knee, the Achilles, the shoulder, the elbow.",
+  "dur": 3.4970416666666666,
+  "sr": 24000
+ },
+ {
+  "shot": 1,
+  "t": 11.96,
+  "text": "It hurts when you load it, it gets better with rest, and then it comes right back.",
+  "spoken": "It hurts when you load it, it gets better with rest, and then it comes right back.",
+  "dur": 4.586666666666667,
+  "sr": 24000
+ },
+ {
+  "shot": 1,
+  "t": 18.630000000000003,
+  "text": "So what is actually going on in there, and why does exercise fix it?",
+  "spoken": "So what is actually going on in there, and why does exercise fix it?",
+  "dur": 4.251666666666667,
+  "sr": 24000
+ },
+ {
+  "shot": 2,
+  "t": 0,
+  "text": "A healthy tendon is like a thick, strong rope made of collagen fibers, all lined up in the same direction.",
+  "spoken": "A healthy tendon is like a thick, strong rope made of collagen fibers, all lined up in the same direction.",
+  "dur": 6.677333333333333,
+  "sr": 24000
+ },
+ {
+  "shot": 2,
+  "t": 7.749999999999999,
+  "text": "It connects muscle to bone, and its job is to store and release energy, like a spring.",
+  "spoken": "It connects muscle to bone, and its job is to store and release energy, like a spring.",
+  "dur": 5.346958333333333,
+  "sr": 24000
+ },
+ {
+  "shot": 2,
+  "t": 14.419999999999998,
+  "text": "Every time you jump, sprint, or cut, the tendon stretches and snaps back.",
+  "spoken": "Every time you jump, sprint, or cut, the tendon stretches and snaps back.",
+  "dur": 4.4535,
+  "sr": 24000
+ },
+ {
+  "shot": 2,
+  "t": 19.65,
+  "text": "Between those fibers are tendon cells that constantly maintain and rebuild the tissue.",
+  "spoken": "Between those fibers are tendon cells that constantly maintain and rebuild the tissue.",
+  "dur": 5.0986666666666665,
+  "sr": 24000
+ },
+ {
+  "shot": 3,
+  "t": 0,
+  "text": "Here is the key idea. Tendon cells respond to mechanical load.",
+  "spoken": "Here is the key idea. Tendon cells respond to mechanical load.",
+  "dur": 4.286125,
+  "sr": 24000
+ },
+ {
+  "shot": 3,
+  "t": 4.51,
+  "text": "When you load a tendon in a progressive way, the cells sense the force and build more collagen, and over time the tendon gets stronger and stiffer.",
+  "spoken": "When you load a tendon in a progressive way, the cells sense the force and build more collagen, and over time the tendon gets stronger and stiffer.",
+  "dur": 8.657333333333334,
+  "sr": 24000
+ },
+ {
+  "shot": 3,
+  "t": 14.78,
+  "text": "Think of it as two numbers. How much load the tendon is asked to handle, and how much load it has the capacity to handle.",
+  "spoken": "Think of it as two numbers. How much load the tendon is asked to handle, and how much load it has the capacity to handle.",
+  "dur": 7.317333333333333,
+  "sr": 24000
+ },
+ {
+  "shot": 3,
+  "t": 24.33,
+  "text": "As long as capacity stays above load, the tendon is fine.",
+  "spoken": "As long as capacity stays above load, the tendon is fine.",
+  "dur": 3.84,
+  "sr": 24000
+ },
+ {
+  "shot": 4,
+  "t": 0,
+  "text": "Now picture a sudden spike in load. A new season, more jumping, a tournament weekend.",
+  "spoken": "Now picture a sudden spike in load. A new season, more jumping, a tournament weekend.",
+  "dur": 5.546166666666666,
+  "sr": 24000
+ },
+ {
+  "shot": 4,
+  "t": 5.949999999999999,
+  "text": "Load jumps above capacity.",
+  "spoken": "Load jumps above capacity.",
+  "dur": 1.8768333333333334,
+  "sr": 24000
+ },
+ {
+  "shot": 4,
+  "t": 7.9399999999999995,
+  "text": "The tendon cells react by producing large molecules that pull in water, and the tendon thickens.",
+  "spoken": "The tendon cells react by producing large molecules that pull in water, and the tendon thickens.",
+  "dur": 6.016,
+  "sr": 24000
+ },
+ {
+  "shot": 4,
+  "t": 14.25,
+  "text": "Notice what this is. The classic model describes this early stage as a non-inflammatory reaction to overload, not a classic infection-style inflammation.",
+  "spoken": "Notice what this is. The classic model describes this early stage as a non-inflammatory reaction to overload, not a classic infection-style inflammation.",
+  "dur": 10.602666666666666,
+  "sr": 24000
+ },
+ {
+  "shot": 4,
+  "t": 22.72,
+  "text": "The tendon is not broken. It is reacting.",
+  "spoken": "The tendon is not broken. It is reacting.",
+  "dur": 2.887166666666667,
+  "sr": 24000
+ },
+ {
+  "shot": 5,
+  "t": 0,
+  "text": "Researchers Cook and Purdam proposed a continuum model to explain the different stages of tendon pathology.",
+  "spoken": "Researchers Cook and Purdam proposed a continuum model to explain the different stages of tendon pathology.",
+  "dur": 6.954666666666666,
+  "sr": 24000
+ },
+ {
+  "shot": 5,
+  "t": 6.31,
+  "text": "First, the reactive stage, where the tendon thickens in response to overload.",
+  "spoken": "First, the reactive stage, where the tendon thickens in response to overload.",
+  "dur": 4.778666666666667,
+  "sr": 24000
+ },
+ {
+  "shot": 5,
+  "t": 11.18,
+  "text": "Second, a disrepair stage, where the structure becomes more disorganized and the body tries to remodel.",
+  "spoken": "Second, a disrepair stage, where the structure becomes more disorganized and the body tries to remodel.",
+  "dur": 6.4,
+  "sr": 24000
+ },
+ {
+  "shot": 5,
+  "t": 17.49,
+  "text": "And third, a degenerative stage, where parts of the tendon have changed in a way that is much harder to reverse.",
+  "spoken": "And third, a degenerative stage, where parts of the tendon have changed in a way that is much harder to reverse.",
+  "dur": 6.848,
+  "sr": 24000
+ },
+ {
+  "shot": 5,
+  "t": 25.599999999999998,
+  "text": "The early stages have a lot of capacity to recover.",
+  "spoken": "The early stages have a lot of capacity to recover.",
+  "dur": 3.3706666666666667,
+  "sr": 24000
+ },
+ {
+  "shot": 5,
+  "t": 29.749999999999996,
+  "text": "And the model has been revisited and refined since, partly because our imaging is not good enough to perfectly test it in humans.",
+  "spoken": "And the model has been revisited and refined since, partly because our imaging is not good enough to perfectly test it in humans.",
+  "dur": 8.106666666666667,
+  "sr": 24000
+ },
+ {
+  "shot": 5,
+  "t": 38.58,
+  "text": "So treat it as a useful map, not a perfect one.",
+  "spoken": "So treat it as a useful map, not a perfect one.",
+  "dur": 3.050666666666667,
+  "sr": 24000
+ },
+ {
+  "shot": 6,
+  "t": 0,
+  "text": "Here is something that surprises a lot of people.",
+  "spoken": "Here is something that surprises a lot of people.",
+  "dur": 2.7460833333333334,
+  "sr": 24000
+ },
+ {
+  "shot": 6,
+  "t": 3.79,
+  "text": "What a tendon looks like on imaging does not line up neatly with how much it hurts.",
+  "spoken": "What a tendon looks like on imaging does not line up neatly with how much it hurts.",
+  "dur": 4.9054166666666665,
+  "sr": 24000
+ },
+ {
+  "shot": 6,
+  "t": 10.46,
+  "text": "Plenty of people have messy-looking tendons with no pain, and some people have a painful tendon that looks fairly normal.",
+  "spoken": "Plenty of people have messy-looking tendons with no pain, and some people have a painful tendon that looks fairly normal.",
+  "dur": 7.296,
+  "sr": 24000
+ },
+ {
+  "shot": 6,
+  "t": 18.21,
+  "text": "Pain is not a direct meter reading from the tissue. It is an output produced by the nervous system, and that system can be sensitized.",
+  "spoken": "Pain is not a direct meter reading from the tissue. It is an output produced by the nervous system, and that system can be sensitized.",
+  "dur": 8.384,
+  "sr": 24000
+ },
+ {
+  "shot": 6,
+  "t": 27.76,
+  "text": "Nerves around the tendon become more reactive, and the spinal cord and brain can turn the volume up.",
+  "spoken": "Nerves around the tendon become more reactive, and the spinal cord and brain can turn the volume up.",
+  "dur": 6.004708333333333,
+  "sr": 24000
+ },
+ {
+  "shot": 6,
+  "t": 34.79,
+  "text": "That is why we cannot just treat the picture. We have to treat the person.",
+  "spoken": "That is why we cannot just treat the picture. We have to treat the person.",
+  "dur": 3.968375,
+  "sr": 24000
+ },
+ {
+  "shot": 7,
+  "t": 0,
+  "text": "This is why rest alone so often fails.",
+  "spoken": "This is why rest alone so often fails.",
+  "dur": 2.50225,
+  "sr": 24000
+ },
+ {
+  "shot": 7,
+  "t": 3.4299999999999997,
+  "text": "Rest calms the symptoms, because you stop poking the sensitive tendon.",
+  "spoken": "Rest calms the symptoms, because you stop poking the sensitive tendon.",
+  "dur": 4.394666666666667,
+  "sr": 24000
+ },
+ {
+  "shot": 7,
+  "t": 7.9399999999999995,
+  "text": "But it does nothing to rebuild capacity, and it can actually let capacity slip.",
+  "spoken": "But it does nothing to rebuild capacity, and it can actually let capacity slip.",
+  "dur": 4.672,
+  "sr": 24000
+ },
+ {
+  "shot": 7,
+  "t": 13.53,
+  "text": "So the athlete comes back, load goes right back above capacity, and the pain returns.",
+  "spoken": "So the athlete comes back, load goes right back above capacity, and the pain returns.",
+  "dur": 5.546666666666667,
+  "sr": 24000
+ },
+ {
+  "shot": 7,
+  "t": 19.479999999999997,
+  "text": "The tendon does not need to be protected forever. It needs to be loaded in a smart, progressive way.",
+  "spoken": "The tendon does not need to be protected forever. It needs to be loaded in a smart, progressive way.",
+  "dur": 5.866666666666666,
+  "sr": 24000
+ },
+ {
+  "shot": 8,
+  "t": 0,
+  "text": "So what does the evidence say?",
+  "spoken": "So what does the evidence say?",
+  "dur": 1.705125,
+  "sr": 24000
+ },
+ {
+  "shot": 8,
+  "t": 2.71,
+  "text": "Across systematic reviews and meta-analyses, structured tendon loading exercise remains central to rehabilitation.",
+  "spoken": "Across systematic reviews and meta-analyses, structured tendon loading exercise remains central to rehabilitation.",
+  "dur": 7.8293333333333335,
+  "sr": 24000
+ },
+ {
+  "shot": 8,
+  "t": 7.9399999999999995,
+  "text": "But here is the part that surprises people. When researchers compare isometrics, eccentrics, heavy slow resistance, and other loading styles head to head, no single one comes out clearly on top.",
+  "spoken": "But here is the part that surprises people. When researchers compare isometrics, eccentrics, heavy slow resistance, and other loading styles head to head, no single one comes out clearly on top.",
+  "dur": 13.262125,
+  "sr": 24000
+ },
+ {
+  "shot": 8,
+  "t": 19.65,
+  "text": "A 2023 meta-analysis of Achilles tendinopathy concluded that regardless of the protocol, heavy slow resistance, eccentric, concentric, or isometric, tendon loading remains an effective and recommended intervention.",
+  "spoken": "A 2023 meta-analysis of Achilles tendinopathy concluded that regardless of the protocol, heavy slow resistance, eccentric, concentric, or isometric, tendon loading remains an effective and recommended intervention.",
+  "dur": 15.977208333333333,
+  "sr": 24000
+ },
+ {
+  "shot": 8,
+  "t": 29.919999999999998,
+  "text": "They all follow a similar pattern, which is to gradually increase the load to improve load tolerance.",
+  "spoken": "They all follow a similar pattern, which is to gradually increase the load to improve load tolerance.",
+  "dur": 6.1866666666666665,
+  "sr": 24000
+ },
+ {
+  "shot": 8,
+  "t": 36.589999999999996,
+  "text": "A recent patellar tendon network meta-analysis found that no intervention demonstrated statistical superiority over heavy slow resistance training.",
+  "spoken": "A recent patellar tendon network meta-analysis found that no intervention demonstrated statistical superiority over heavy slow resistance training.",
+  "dur": 10.133333333333333,
+  "sr": 24000
+ },
+ {
+  "shot": 8,
+  "t": 43.62,
+  "text": "And the certainty of the evidence is still low to moderate, so we should be humble about the details.",
+  "spoken": "And the certainty of the evidence is still low to moderate, so we should be humble about the details.",
+  "dur": 5.652208333333333,
+  "sr": 24000
+ },
+ {
+  "shot": 9,
+  "t": 0,
+  "text": "Inside the tendon, controlled mechanical tension is the signal that tells tendon cells to build.",
+  "spoken": "Inside the tendon, controlled mechanical tension is the signal that tells tendon cells to build.",
+  "dur": 6.357333333333333,
+  "sr": 24000
+ },
+ {
+  "shot": 9,
+  "t": 5.949999999999999,
+  "text": "Studies of tendon adaptation to loading show that increased chronic loading leads to structural and mechanical changes, such as a stiffer and thicker tendon.",
+  "spoken": "Studies of tendon adaptation to loading show that increased chronic loading leads to structural and mechanical changes, such as a stiffer and thicker tendon.",
+  "dur": 10.026666666666667,
+  "sr": 24000
+ },
+ {
+  "shot": 9,
+  "t": 15.14,
+  "text": "Heavy slow resistance work, for example, is thought to increase tendon stiffness and cross-sectional area by applying controlled mechanical tension.",
+  "spoken": "Heavy slow resistance work, for example, is thought to increase tendon stiffness and cross-sectional area by applying controlled mechanical tension.",
+  "dur": 9.216,
+  "sr": 24000
+ },
+ {
+  "shot": 9,
+  "t": 22.89,
+  "text": "But this is slow. Tendons adapt over weeks and months, not days.",
+  "spoken": "But this is slow. Tendons adapt over weeks and months, not days.",
+  "dur": 4.215416666666667,
+  "sr": 24000
+ },
+ {
+  "shot": 9,
+  "t": 27.76,
+  "text": "That is why we keep telling athletes to stay patient and consistent.",
+  "spoken": "That is why we keep telling athletes to stay patient and consistent.",
+  "dur": 3.809041666666667,
+  "sr": 24000
+ },
+ {
+  "shot": 10,
+  "t": 0,
+  "text": "But if tendon rebuilding takes weeks, why do some athletes feel better right after a session?",
+  "spoken": "But if tendon rebuilding takes weeks, why do some athletes feel better right after a session?",
+  "dur": 5.4185,
+  "sr": 24000
+ },
+ {
+  "shot": 10,
+  "t": 6.31,
+  "text": "Because there is a second, much faster mechanism, and it is in the nervous system.",
+  "spoken": "Because there is a second, much faster mechanism, and it is in the nervous system.",
+  "dur": 4.8213333333333335,
+  "sr": 24000
+ },
+ {
+  "shot": 10,
+  "t": 12.259999999999998,
+  "text": "One study of patellar tendinopathy found that a single bout of isometric contractions reduced tendon pain immediately, for at least 45 minutes afterward, and increased strength.",
+  "spoken": "One study of patellar tendinopathy found that a single bout of isometric contractions reduced tendon pain immediately, for at least 45 minutes afterward, and increased strength.",
+  "dur": 12.032,
+  "sr": 24000
+ },
+ {
+  "shot": 10,
+  "t": 22.169999999999998,
+  "text": "Importantly, the drop in pain was paralleled by a reduction in cortical inhibition, which tells us the brain's motor control and pain systems were responding, not just the tendon.",
+  "spoken": "Importantly, the drop in pain was paralleled by a reduction in cortical inhibition, which tells us the brain's motor control and pain systems were responding, not just the tendon.",
+  "dur": 11.584,
+  "sr": 24000
+ },
+ {
+  "shot": 10,
+  "t": 33.16,
+  "text": "That fits the broader picture that exercise engages the body's own pain inhibition system, including endogenous opioids and serotonin.",
+  "spoken": "That fits the broader picture that exercise engages the body's own pain inhibition system, including endogenous opioids and serotonin.",
+  "dur": 9.173333333333334,
+  "sr": 24000
+ },
+ {
+  "shot": 11,
+  "t": 0,
+  "text": "So there are two clocks running at the same time.",
+  "spoken": "So there are two clocks running at the same time.",
+  "dur": 2.4522916666666665,
+  "sr": 24000
+ },
+ {
+  "shot": 11,
+  "t": 4.1499999999999995,
+  "text": "A fast clock in the nervous system that can turn pain down within minutes or hours, and a slow clock in the tendon tissue that rebuilds capacity over weeks and months.",
+  "spoken": "A fast clock in the nervous system that can turn pain down within minutes or hours, and a slow clock in the tendon tissue that rebuilds capacity over weeks and months.",
+  "dur": 10.133333333333333,
+  "sr": 24000
+ },
+ {
+  "shot": 11,
+  "t": 15.86,
+  "text": "The fast clock is what makes loading tolerable and keeps the athlete training.",
+  "spoken": "The fast clock is what makes loading tolerable and keeps the athlete training.",
+  "dur": 4.48,
+  "sr": 24000
+ },
+ {
+  "shot": 11,
+  "t": 21.09,
+  "text": "The slow clock is what actually makes the tendon more resilient.",
+  "spoken": "The slow clock is what actually makes the tendon more resilient.",
+  "dur": 3.8186666666666667,
+  "sr": 24000
+ },
+ {
+  "shot": 11,
+  "t": 25.6,
+  "text": "Good rehab uses both.",
+  "spoken": "Good rehab uses both.",
+  "dur": 1.5936666666666666,
+  "sr": 24000
+ },
+ {
+  "shot": 12,
+  "t": 0,
+  "text": "Let us be honest about what we do not know.",
+  "spoken": "Let us be honest about what we do not know.",
+  "dur": 2.76125,
+  "sr": 24000
+ },
+ {
+  "shot": 12,
+  "t": 4.1499999999999995,
+  "text": "The certainty of the evidence is generally low to moderate, so we should not pretend there is one perfect protocol.",
+  "spoken": "The certainty of the evidence is generally low to moderate, so we should not pretend there is one perfect protocol.",
+  "dur": 6.826666666666667,
+  "sr": 24000
+ },
+ {
+  "shot": 12,
+  "t": 11.899999999999999,
+  "text": "Metabolic health appears to matter too. A recent systematic review found that conditions like metabolic syndrome significantly impair outcomes from standard rehab protocols, and some of the proposed reasons involve changes to collagen quality in the tendon.",
+  "spoken": "Metabolic health appears to matter too. A recent systematic review found that conditions like metabolic syndrome significantly impair outcomes from standard rehab protocols, and some of the proposed reasons involve changes to collagen quality in the tendon.",
+  "dur": 17.045333333333332,
+  "sr": 24000
+ },
+ {
+  "shot": 12,
+  "t": 25.77,
+  "text": "And the continuum model suggests that an irritable, early reactive tendon may need a different dose than a long-standing degenerative one.",
+  "spoken": "And the continuum model suggests that an irritable, early reactive tendon may need a different dose than a long-standing degenerative one.",
+  "dur": 8.96,
+  "sr": 24000
+ },
+ {
+  "shot": 12,
+  "t": 33.879999999999995,
+  "text": "So the plan has to fit the athlete and the stage of the tendon.",
+  "spoken": "So the plan has to fit the athlete and the stage of the tendon.",
+  "dur": 3.751125,
+  "sr": 24000
+ },
+ {
+  "shot": 13,
+  "t": 0,
+  "text": "So here is how we use this.",
+  "spoken": "So here is how we use this.",
+  "dur": 1.856,
+  "sr": 24000
+ },
+ {
+  "shot": 13,
+  "t": 3.0700000000000003,
+  "text": "We load the tendon instead of just resting it.",
+  "spoken": "We load the tendon instead of just resting it.",
+  "dur": 2.6443333333333334,
+  "sr": 24000
+ },
+ {
+  "shot": 13,
+  "t": 6.86,
+  "text": "We progress gradually as capacity improves.",
+  "spoken": "We progress gradually as capacity improves.",
+  "dur": 2.7944583333333335,
+  "sr": 24000
+ },
+ {
+  "shot": 13,
+  "t": 9.57,
+  "text": "We use symptoms as feedback, not as an automatic stop sign.",
+  "spoken": "We use symptoms as feedback, not as an automatic stop sign.",
+  "dur": 3.9825416666666666,
+  "sr": 24000
+ },
+ {
+  "shot": 13,
+  "t": 14.08,
+  "text": "We set the expectation that tissue change takes weeks to months, even if the nervous system gives us quicker relief along the way.",
+  "spoken": "We set the expectation that tissue change takes weeks to months, even if the nervous system gives us quicker relief along the way.",
+  "dur": 7.786666666666667,
+  "sr": 24000
+ },
+ {
+  "shot": 13,
+  "t": 22.91,
+  "text": "We look at the whole athlete, not just the tendon.",
+  "spoken": "We look at the whole athlete, not just the tendon.",
+  "dur": 2.859375,
+  "sr": 24000
+ },
+ {
+  "shot": 13,
+  "t": 27.06,
+  "text": "And we match the dose to how irritable the tendon is.",
+  "spoken": "And we match the dose to how irritable the tendon is.",
+  "dur": 3.029333333333333,
+  "sr": 24000
+ },
+ {
+  "shot": 13,
+  "t": 31.57,
+  "text": "We do not claim we are breaking up scar tissue or releasing something.",
+  "spoken": "We do not claim we are breaking up scar tissue or releasing something.",
+  "dur": 4.032,
+  "sr": 24000
+ },
+ {
+  "shot": 13,
+  "t": 36.8,
+  "text": "We are building capacity, and we are calming the system that is amplifying the pain.",
+  "spoken": "We are building capacity, and we are calming the system that is amplifying the pain.",
+  "dur": 4.920916666666667,
+  "sr": 24000
+ },
+ {
+  "shot": 14,
+  "t": 0,
+  "text": "Tendons are not fragile, and they are not broken.",
+  "spoken": "Tendons are not fragile, and they are not broken.",
+  "dur": 3.0269166666666667,
+  "sr": 24000
+ },
+ {
+  "shot": 14,
+  "t": 3.79,
+  "text": "They are adaptive tissue that needs the right load, at the right dose, over enough time.",
+  "spoken": "They are adaptive tissue that needs the right load, at the right dose, over enough time.",
+  "dur": 5.321458333333333,
+  "sr": 24000
+ },
+ {
+  "shot": 14,
+  "t": 10.1,
+  "text": "Load it, build it, and trust it.",
+  "spoken": "Load it, build it, and trust it.",
+  "dur": 1.6867083333333333,
+  "sr": 24000
+ },
+ {
+  "shot": 15,
+  "t": 0.5,
+  "text": "The sources behind this script are listed on screen.",
+  "spoken": "The sources behind this script are listed on screen.",
+  "dur": 2.88,
+  "sr": 24000
+ }
+]
