@@ -1,0 +1,522 @@
+[
+ {
+  "shot": 0,
+  "t": 0,
+  "text": "Turning the volume down. How exercise reduces pain, step by step through the nervous system.",
+  "spoken": "Turning the volume down. How exercise reduces pain, step by step through the nervous system.",
+  "dur": 6.101333333333334,
+  "sr": 24000
+ },
+ {
+  "shot": 1,
+  "t": 0,
+  "text": "Here is something every clinician sees.",
+  "spoken": "Here is something every clinician sees.",
+  "dur": 2.24,
+  "sr": 24000
+ },
+ {
+  "shot": 1,
+  "t": 2.71,
+  "text": "An athlete walks in sore. Twenty minutes into exercise, the pain is lower.",
+  "spoken": "An athlete walks in sore. Twenty minutes into exercise, the pain is lower.",
+  "dur": 4.928,
+  "sr": 24000
+ },
+ {
+  "shot": 1,
+  "t": 7.9399999999999995,
+  "text": "Nothing in the tissue has healed in twenty minutes. So what changed?",
+  "spoken": "Nothing in the tissue has healed in twenty minutes. So what changed?",
+  "dur": 3.7965833333333334,
+  "sr": 24000
+ },
+ {
+  "shot": 1,
+  "t": 12.809999999999999,
+  "text": "The answer lives in the nervous system. Researchers call it exercise-induced hypoalgesia: a short-term drop in pain sensitivity after exercise.",
+  "spoken": "The answer lives in the nervous system. Researchers call it exercise-induced hypoalgesia: a short-term drop in pain sensitivity after exercise.",
+  "dur": 10.133333333333333,
+  "sr": 24000
+ },
+ {
+  "shot": 2,
+  "t": 0,
+  "text": "Start with the alarm system.",
+  "spoken": "Start with the alarm system.",
+  "dur": 1.72725,
+  "sr": 24000
+ },
+ {
+  "shot": 2,
+  "t": 2.3499999999999996,
+  "text": "Specialized nerve endings called nociceptors detect potential threats: pressure, heat, and chemicals released by irritated tissue.",
+  "spoken": "Specialized nerve endings called nociceptors detect potential threats: pressure, heat, and chemicals released by irritated tissue.",
+  "dur": 8.618666666666666,
+  "sr": 24000
+ },
+ {
+  "shot": 2,
+  "t": 8.66,
+  "text": "They send signals along two kinds of fibers: fast A-delta fibers, and slower C fibers.",
+  "spoken": "They send signals along two kinds of fibers: fast A delta fibers, and slower C fibers.",
+  "dur": 5.888,
+  "sr": 24000
+ },
+ {
+  "shot": 2,
+  "t": 14.61,
+  "text": "Those signals reach the spinal cord at the dorsal horn, the first relay station.",
+  "spoken": "Those signals reach the spinal cord at the dorsal horn, the first relay station.",
+  "dur": 5.006125,
+  "sr": 24000
+ },
+ {
+  "shot": 2,
+  "t": 20.2,
+  "text": "There, the incoming nerve releases glutamate and substance P onto a second nerve, which carries the signal up to the brain.",
+  "spoken": "There, the incoming nerve releases glutamate and substance P onto a second nerve, which carries the signal up to the brain.",
+  "dur": 7.616,
+  "sr": 24000
+ },
+ {
+  "shot": 2,
+  "t": 28.31,
+  "text": "The brain weighs that signal against context, memory, and threat, and then decides whether to produce pain.",
+  "spoken": "The brain weighs that signal against context, memory, and threat, and then decides whether to produce pain.",
+  "dur": 6.634666666666667,
+  "sr": 24000
+ },
+ {
+  "shot": 2,
+  "t": 34.98,
+  "text": "Nociception is the signal. Pain is the brain's output.",
+  "spoken": "Nociception is the signal. Pain is the brain's output.",
+  "dur": 3.4979583333333335,
+  "sr": 24000
+ },
+ {
+  "shot": 3,
+  "t": 0,
+  "text": "But the dorsal horn is not a simple relay. It works more like a gate.",
+  "spoken": "But the dorsal horn is not a simple relay. It works more like a gate.",
+  "dur": 4.437333333333333,
+  "sr": 24000
+ },
+ {
+  "shot": 3,
+  "t": 5.949999999999999,
+  "text": "This idea goes back to the gate control theory, proposed by Melzack and Wall in 1965.",
+  "spoken": "This idea goes back to the gate control theory, proposed by Melzack and Wall in 1965.",
+  "dur": 6.866208333333334,
+  "sr": 24000
+ },
+ {
+  "shot": 3,
+  "t": 12.259999999999998,
+  "text": "Local inhibitory neurons in the spinal cord can close the gate.",
+  "spoken": "Local inhibitory neurons in the spinal cord can close the gate.",
+  "dur": 4.394666666666667,
+  "sr": 24000
+ },
+ {
+  "shot": 3,
+  "t": 16.769999999999996,
+  "text": "And signals traveling down from the brain can close it, or open it wider.",
+  "spoken": "And signals traveling down from the brain can close it, or open it wider.",
+  "dur": 4.581125,
+  "sr": 24000
+ },
+ {
+  "shot": 3,
+  "t": 22.359999999999996,
+  "text": "So how much of the signal gets through depends on what else is happening in the system.",
+  "spoken": "So how much of the signal gets through depends on what else is happening in the system.",
+  "dur": 4.947125,
+  "sr": 24000
+ },
+ {
+  "shot": 4,
+  "t": 0,
+  "text": "When pain persists, this system can become sensitized.",
+  "spoken": "When pain persists, this system can become sensitized.",
+  "dur": 3.449,
+  "sr": 24000
+ },
+ {
+  "shot": 4,
+  "t": 3.4299999999999997,
+  "text": "Neurons in the dorsal horn become more responsive, a process called central sensitization.",
+  "spoken": "Neurons in the dorsal horn become more responsive, a process called central sensitization.",
+  "dur": 6.096916666666667,
+  "sr": 24000
+ },
+ {
+  "shot": 4,
+  "t": 8.66,
+  "text": "And pathways from the brainstem can shift from dampening signals to amplifying them.",
+  "spoken": "And pathways from the brainstem can shift from dampening signals to amplifying them.",
+  "dur": 5.013333333333334,
+  "sr": 24000
+ },
+ {
+  "shot": 4,
+  "t": 13.89,
+  "text": "Now the same input produces a bigger output. That is why a sore area can hurt more than the state of the tissue would predict.",
+  "spoken": "Now the same input produces a bigger output. That is why a sore area can hurt more than the state of the tissue would predict.",
+  "dur": 7.327875,
+  "sr": 24000
+ },
+ {
+  "shot": 5,
+  "t": 0,
+  "text": "The body also has its own brake system, and exercise is one of the most reliable ways to press it.",
+  "spoken": "The body also has its own brake system, and exercise is one of the most reliable ways to press it.",
+  "dur": 6.1866666666666665,
+  "sr": 24000
+ },
+ {
+  "shot": 5,
+  "t": 7.749999999999999,
+  "text": "It runs from the brain down to the spinal cord.",
+  "spoken": "It runs from the brain down to the spinal cord.",
+  "dur": 2.7714583333333334,
+  "sr": 24000
+ },
+ {
+  "shot": 5,
+  "t": 11.899999999999999,
+  "text": "Higher brain areas activate the periaqueductal gray, or PAG, in the midbrain.",
+  "spoken": "Higher brain areas activate the periaqueductal gray, or P A G, in the midbrain.",
+  "dur": 5.76,
+  "sr": 24000
+ },
+ {
+  "shot": 5,
+  "t": 16.77,
+  "text": "The PAG signals the rostral ventromedial medulla, or RVM, in the brainstem.",
+  "spoken": "The P A G signals the rostral ventromedial medulla, or R V M, in the brainstem.",
+  "dur": 5.9093333333333335,
+  "sr": 24000
+ },
+ {
+  "shot": 5,
+  "t": 21.64,
+  "text": "From the RVM, nerve fibers run down to the dorsal horn and release serotonin.",
+  "spoken": "From the R V M, nerve fibers run down to the dorsal horn and release serotonin.",
+  "dur": 5.461333333333333,
+  "sr": 24000
+ },
+ {
+  "shot": 5,
+  "t": 27.23,
+  "text": "A parallel pathway from the locus coeruleus releases noradrenaline.",
+  "spoken": "A parallel pathway from the locus coeruleus releases noradrenaline.",
+  "dur": 4.928,
+  "sr": 24000
+ },
+ {
+  "shot": 5,
+  "t": 31.02,
+  "text": "Together, they turn down the incoming signal right at the gate.",
+  "spoken": "Together, they turn down the incoming signal right at the gate.",
+  "dur": 3.5759166666666666,
+  "sr": 24000
+ },
+ {
+  "shot": 6,
+  "t": 0,
+  "text": "Now zoom into that gate.",
+  "spoken": "Now zoom into that gate.",
+  "dur": 1.5265,
+  "sr": 24000
+ },
+ {
+  "shot": 6,
+  "t": 2.3499999999999996,
+  "text": "The body's own opioids, enkephalins and beta-endorphin, bind to mu-opioid receptors on the incoming nerve ending.",
+  "spoken": "The body's own opioids, enkephalins and beta-endorphin, bind to mew opioid receptors on the incoming nerve ending.",
+  "dur": 8.106666666666667,
+  "sr": 24000
+ },
+ {
+  "shot": 6,
+  "t": 8.66,
+  "text": "That reduces how much glutamate and substance P it releases.",
+  "spoken": "That reduces how much glutamate and substance P it releases.",
+  "dur": 3.648,
+  "sr": 24000
+ },
+ {
+  "shot": 6,
+  "t": 12.809999999999999,
+  "text": "They also act on the receiving neuron, making it harder to fire.",
+  "spoken": "They also act on the receiving neuron, making it harder to fire.",
+  "dur": 3.925333333333333,
+  "sr": 24000
+ },
+ {
+  "shot": 6,
+  "t": 17.68,
+  "text": "Noradrenaline adds to this through alpha-2 receptors.",
+  "spoken": "Noradrenaline adds to this through alpha two receptors.",
+  "dur": 3.2051666666666665,
+  "sr": 24000
+ },
+ {
+  "shot": 6,
+  "t": 20.75,
+  "text": "The result: less of the signal gets passed up to the brain. Same tissue. Quieter message.",
+  "spoken": "The result: less of the signal gets passed up to the brain. Same tissue. Quieter message.",
+  "dur": 5.354666666666667,
+  "sr": 24000
+ },
+ {
+  "shot": 7,
+  "t": 0,
+  "text": "Opioids are not the whole story.",
+  "spoken": "Opioids are not the whole story.",
+  "dur": 2.0734583333333334,
+  "sr": 24000
+ },
+ {
+  "shot": 7,
+  "t": 2.71,
+  "text": "When researchers block opioid receptors with a drug called naloxone, exercise still reduces pain in some studies, and not in others.",
+  "spoken": "When researchers block opioid receptors with a drug called naloxone, exercise still reduces pain in some studies, and not in others.",
+  "dur": 9.002083333333333,
+  "sr": 24000
+ },
+ {
+  "shot": 7,
+  "t": 10.82,
+  "text": "Exercise also raises endocannabinoids, the body's own cannabis-like molecules, which act on CB1 receptors along these same pain pathways.",
+  "spoken": "Exercise also raises endocannabinoids, the body's own cannabis-like molecules, which act on C B one receptors along these same pain pathways.",
+  "dur": 10.858666666666666,
+  "sr": 24000
+ },
+ {
+  "shot": 7,
+  "t": 18.21,
+  "text": "The honest answer is that several systems are involved, and their contribution probably depends on the type, intensity, and duration of exercise.",
+  "spoken": "The honest answer is that several systems are involved, and their contribution probably depends on the type, intensity, and duration of exercise.",
+  "dur": 9.472,
+  "sr": 24000
+ },
+ {
+  "shot": 8,
+  "t": 0,
+  "text": "The brain's higher centers matter too.",
+  "spoken": "The brain's higher centers matter too.",
+  "dur": 1.984,
+  "sr": 24000
+ },
+ {
+  "shot": 8,
+  "t": 2.71,
+  "text": "Exercise shifts attention, can lift mood, and engages reward circuits.",
+  "spoken": "Exercise shifts attention, can lift mood, and engages reward circuits.",
+  "dur": 4.864,
+  "sr": 24000
+ },
+ {
+  "shot": 8,
+  "t": 6.859999999999999,
+  "text": "Moving a painful area safely can also reduce fear and the sense of threat, and a less threatened brain is more willing to turn the volume down.",
+  "spoken": "Moving a painful area safely can also reduce fear and the sense of threat, and a less threatened brain is more willing to turn the volume down.",
+  "dur": 8.8925,
+  "sr": 24000
+ },
+ {
+  "shot": 8,
+  "t": 17.13,
+  "text": "Expectations and beliefs can influence how much relief people report, so how we explain exercise to a patient matters.",
+  "spoken": "Expectations and beliefs can influence how much relief people report, so how we explain exercise to a patient matters.",
+  "dur": 7.786666666666667,
+  "sr": 24000
+ },
+ {
+  "shot": 9,
+  "t": 0,
+  "text": "One strong clue that this happens centrally:",
+  "spoken": "One strong clue that this happens centrally:",
+  "dur": 2.347,
+  "sr": 24000
+ },
+ {
+  "shot": 9,
+  "t": 3.0700000000000003,
+  "text": "the effect is not limited to the muscles you work.",
+  "spoken": "the effect is not limited to the muscles you work.",
+  "dur": 2.9013333333333335,
+  "sr": 24000
+ },
+ {
+  "shot": 9,
+  "t": 7.22,
+  "text": "In many studies, exercising one part of the body reduces pain sensitivity in other, distant areas too.",
+  "spoken": "In many studies, exercising one part of the body reduces pain sensitivity in other, distant areas too.",
+  "dur": 7.117375,
+  "sr": 24000
+ },
+ {
+  "shot": 9,
+  "t": 13.89,
+  "text": "A purely local explanation cannot do that. A brake at the level of the spinal cord and brain can.",
+  "spoken": "A purely local explanation cannot do that. A brake at the level of the spinal cord and brain can.",
+  "dur": 6.634666666666667,
+  "sr": 24000
+ },
+ {
+  "shot": 10,
+  "t": 0,
+  "text": "This gives us two time scales, like the two clocks in the tendon video.",
+  "spoken": "This gives us two time scales, like the two clocks in the tendon video.",
+  "dur": 4.159166666666667,
+  "sr": 24000
+ },
+ {
+  "shot": 10,
+  "t": 5.59,
+  "text": "After a single session, the drop in pain sensitivity typically lasts minutes, sometimes up to about half an hour.",
+  "spoken": "After a single session, the drop in pain sensitivity typically lasts minutes, sometimes up to about half an hour.",
+  "dur": 7.168,
+  "sr": 24000
+ },
+ {
+  "shot": 10,
+  "t": 12.98,
+  "text": "With regular exercise over weeks, animal research shows lasting changes in this system: more opioid activity in the PAG and RVM, less amplifying activity in the brainstem, and immune cells in muscle shifting toward an anti-inflammatory state that releases interleukin-10.",
+  "spoken": "With regular exercise over weeks, animal research shows lasting changes in this system: more opioid activity in the P A G and R V M, less amplifying activity in the brainstem, and immune cells in muscle shifting toward an anti-inflammatory state that releases interleukin-10.",
+  "dur": 19.238,
+  "sr": 24000
+ },
+ {
+  "shot": 10,
+  "t": 27.93,
+  "text": "In people, regular exercise is associated with lower pain sensitivity, and it improves many chronic pain conditions, although the improvements are often modest and the evidence quality is mixed.",
+  "spoken": "In people, regular exercise is associated with lower pain sensitivity, and it improves many chronic pain conditions, although the improvements are often modest and the evidence quality is mixed.",
+  "dur": 12.685041666666667,
+  "sr": 24000
+ },
+ {
+  "shot": 11,
+  "t": 0,
+  "text": "Exercise does not always turn pain down.",
+  "spoken": "Exercise does not always turn pain down.",
+  "dur": 2.6422083333333335,
+  "sr": 24000
+ },
+ {
+  "shot": 11,
+  "t": 3.0700000000000003,
+  "text": "In some people with long-standing, widespread pain, a single bout can produce less relief, or even a temporary increase in pain, especially at high intensity.",
+  "spoken": "In some people with long-standing, widespread pain, a single bout can produce less relief, or even a temporary increase in pain, especially at high intensity.",
+  "dur": 11.072,
+  "sr": 24000
+ },
+ {
+  "shot": 11,
+  "t": 12.620000000000001,
+  "text": "That does not mean exercise is wrong for them. It means the dose matters.",
+  "spoken": "That does not mean exercise is wrong for them. It means the dose matters.",
+  "dur": 4.5317083333333334,
+  "sr": 24000
+ },
+ {
+  "shot": 11,
+  "t": 18.21,
+  "text": "Start below the flare threshold, consider working less painful areas first, and build gradually.",
+  "spoken": "Start below the flare threshold, consider working less painful areas first, and build gradually.",
+  "dur": 5.866666666666666,
+  "sr": 24000
+ },
+ {
+  "shot": 11,
+  "t": 23.8,
+  "text": "Over time, regular exercise still helps many of these patients.",
+  "spoken": "Over time, regular exercise still helps many of these patients.",
+  "dur": 4.117333333333334,
+  "sr": 24000
+ },
+ {
+  "shot": 12,
+  "t": 0,
+  "text": "So here is how we use this.",
+  "spoken": "So here is how we use this.",
+  "dur": 1.856,
+  "sr": 24000
+ },
+ {
+  "shot": 12,
+  "t": 3.0700000000000003,
+  "text": "We explain pain as a volume system, not a damage meter.",
+  "spoken": "We explain pain as a volume system, not a damage meter.",
+  "dur": 3.8542083333333332,
+  "sr": 24000
+ },
+ {
+  "shot": 12,
+  "t": 7.58,
+  "text": "We use exercise early, including in less painful areas.",
+  "spoken": "We use exercise early, including in less painful areas.",
+  "dur": 3.814583333333333,
+  "sr": 24000
+ },
+ {
+  "shot": 12,
+  "t": 11.370000000000001,
+  "text": "We choose a dose the patient tolerates, and progress it.",
+  "spoken": "We choose a dose the patient tolerates, and progress it.",
+  "dur": 3.1584166666666667,
+  "sr": 24000
+ },
+ {
+  "shot": 12,
+  "t": 15.52,
+  "text": "Aerobic, resistance, and isometric exercise can all reduce pain, so the best choice is often the one the patient will actually do.",
+  "spoken": "Aerobic, resistance, and isometric exercise can all reduce pain, so the best choice is often the one the patient will actually do.",
+  "dur": 8.768,
+  "sr": 24000
+ },
+ {
+  "shot": 12,
+  "t": 23.990000000000002,
+  "text": "We expect short-term relief from each session, and longer-term change over weeks.",
+  "spoken": "We expect short-term relief from each session, and longer-term change over weeks.",
+  "dur": 4.884333333333333,
+  "sr": 24000
+ },
+ {
+  "shot": 12,
+  "t": 28.860000000000003,
+  "text": "And we watch the response over the next 24 hours, not just during the session.",
+  "spoken": "And we watch the response over the next 24 hours, not just during the session.",
+  "dur": 5.026833333333333,
+  "sr": 24000
+ },
+ {
+  "shot": 13,
+  "t": 0,
+  "text": "Pain is a volume knob, not a damage meter.",
+  "spoken": "Pain is a volume knob, not a damage meter.",
+  "dur": 2.986666666666667,
+  "sr": 24000
+ },
+ {
+  "shot": 13,
+  "t": 3.79,
+  "text": "Exercise is one of the most reliable ways we have to turn it down.",
+  "spoken": "Exercise is one of the most reliable ways we have to turn it down.",
+  "dur": 4.397083333333334,
+  "sr": 24000
+ },
+ {
+  "shot": 14,
+  "t": 0.5,
+  "text": "The sources are listed on screen.",
+  "spoken": "The sources are listed on screen.",
+  "dur": 1.9842083333333334,
+  "sr": 24000
+ }
+]
